@@ -20,6 +20,9 @@ First, activate the SRA tools module in the Baucom lab directory:
 Or, install your own copy of SRA toolkit in your the directory of your choice from the SRA tools repository (https://github.com/ncbi/sra-tools/wiki/02.-Installing-SRA-Toolkit).
 	
 Then, identify the SRA project and samples you want to download. As an example, let's use some samples from Megan Van Etten's work (https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA515629). Use the "Send to" button to download a csv describing what the files are - Send to > File > RunInfo
+
+![The send to menu](https://user-images.githubusercontent.com/22986506/201995645-b8ab2e6a-ab29-40a2-88c2-058f749f3c2b.png)
+
 	
 Downloading a single file:
 
