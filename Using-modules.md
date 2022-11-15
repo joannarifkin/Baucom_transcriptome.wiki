@@ -20,12 +20,19 @@ Then,
 
 `module load [module_name]`
 
+In some cases, the Baucom Lab module is a newer version of the Great Lakes module. You can choose which to use.
 
 ## Commonly used modules and their locations
 
 ### Great Lakes built-in modules
 
-      Bioinformatics
-      Bioinformatics  gcc/10.3.0-k2osx5y
+Bioinformatics
+Bioinformatics  gcc/10.3.0-k2osx5y
 
 ### Baucom custom modules
+
+bcftools_module
+gffread_module
+orthofinder_module
+SRA_tools_module
+STAR_module
