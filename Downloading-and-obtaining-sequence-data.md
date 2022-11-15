@@ -24,8 +24,11 @@ Then, identify the SRA project and samples you want to download. As an example, 
 Downloading a single file:
 
 `vdb-config --prefetch-to-cwd` #Set the download destination directory to the working directory ("cwd" = "current working directory")
+
 `prefetch SRR13449534` #This command prepares the download
+
 `fasterq-dump SRR13449534` #Download the file (fasterq-dump is the high speed version of fastq-dump, which "dumps" a fastq file onto the local server)
+
 `gzip SRR13449534.fastq &` #Compress the fastq file so it takes up less space
 	
 	#For multiple files, use a slurm script like the example. Note that you can change the options for file location etc.
