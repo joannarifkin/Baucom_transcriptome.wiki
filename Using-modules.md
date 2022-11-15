@@ -1,4 +1,4 @@
-# Modules 101
+# Modules
 
 Great Lakes uses a system called LMod (https://lmod.readthedocs.io/en/latest/) to easily load and unload software. 
 
@@ -9,6 +9,18 @@ You can run the following command to determine whether a program you want is ava
 For example, try locating the RNA alignment package STAR (https://github.com/alexdobin/STAR):
 
 `module spider STAR`
+
+To load a module, use the following command:
+
+`module load Bioinformatics`
+
+To list loaded modules, use the following command:
+
+`module list`
+
+To clear all modules, use the following command:
+
+`module purge`
 
 I have also placed some custom modules in Baucom lab long-term storage: /nfs/turbo/rsbaucom/lab/Lmod
 
