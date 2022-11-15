@@ -1,6 +1,17 @@
-Welcome to the Baucom_transcriptome wiki! You can find resources here to perform transcriptome analyses in the Baucom Lab. 
+Welcome to the Baucom_transcriptome wiki! 
 
-First, identify your goals. Do you want to ...
+You can find resources here to perform transcriptome analyses in the [Baucom Lab at the University of Michigan](https://baucomlab.wordpress.com/). 
+
+
+## Conceptual questions
+
+You're here because you're working on a transcriptome analysis project. 
+
+Great! 
+
+Next, identify your goals. 
+
+Do you want to ...
 
 * quantify expression levels?
    * if so ...
@@ -9,8 +20,10 @@ First, identify your goals. Do you want to ...
 * categorize mutations into synonymous vs. nonsynomymous? 
 * perform tests of selection? (e.g. dn/ds)
 
-    Relevant papers:  
-        https://doi.org/10.1186/s13059-016-0881-8
+
+## Analysis steps
+
+The pages linked below describe parts of transcriptome analysis and link to sample scripts and further resources.
 
 [Getting Started](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Getting-Started) - links to learning to navigate a command line interface and to access computing resources at the University of Michigan
 
@@ -91,3 +104,7 @@ First, identify your goals. Do you want to ...
 #8. Call SNPs
 
 	#Filter SNPs
+
+
+    Relevant papers:  
+        https://doi.org/10.1186/s13059-016-0881-8
