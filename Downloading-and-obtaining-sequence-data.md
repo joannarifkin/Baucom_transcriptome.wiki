@@ -43,7 +43,7 @@ There are a variety of other approaches to batch downloading from the SRA. Explo
 
 ## Downloading a genome or annotation from COGE
 
-COGE, the Comparative Genomics platform, contains genomes and annotations for many species. Use a web browser to navigate to the genome of your choice - e.g., the Ipomoea purpurea genome (https://genomevolution.org/coge/GenomeInfo.pl?gid=58735).
+COGE, the Comparative Genomics platform, contains genomes and annotations (files that describe the genomic location of "features," such as genes or TEs) for many species. Use a web browser to navigate to the genome of your choice - e.g., the Ipomoea purpurea genome (https://genomevolution.org/coge/GenomeInfo.pl?gid=58735).
 
 ![Downloading a genome from COGE](https://user-images.githubusercontent.com/22986506/201996058-ec03da02-b26d-4cb3-952f-f8d62f498249.png)
 
