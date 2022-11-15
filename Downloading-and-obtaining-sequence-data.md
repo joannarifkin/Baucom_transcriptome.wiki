@@ -52,3 +52,4 @@ STAR requires a gtf. If only a gff was available, you can convert it with conver
 		
 `export PATH=$PATH:/home/jlrifkin/Software/gffread
 gffread -T Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gff -o Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gtf &`
+
