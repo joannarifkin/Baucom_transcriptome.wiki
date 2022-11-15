@@ -46,7 +46,7 @@ You can interact with COGE either through the graphical interface (click the fil
 COGE may add a string to the beginning of genome fasta headings. Eric Lyons believes this was done "to make blastdb happy when dealing with string vs number names for chromosomes" and provides a perl script to fix it:
 
 `cp Ipomoea_purpurea.faa Ipomoea_purpurea_headings_fixed.faa
-perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &
+perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &`
 
 STAR requires a gtf. If only a gff was available, you can convert it with converting with gffread (https://github.com/gpertea/gffread)
 		
