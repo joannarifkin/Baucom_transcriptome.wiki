@@ -24,6 +24,8 @@ Do you want to ...
 
 ![image](https://user-images.githubusercontent.com/22986506/202009097-07768e34-8b92-47f0-896d-e3566df97506.png)
 
+Typically, in reference-based bioinformatics pipelines, raw sequence data files (.fasta, .fastq, .ubam) are aligned to a reference genome. The resulting alignment files (.sam, .bam) are then used to identify read counts or variants (.vcf). Genome information such as an index (for efficient searching) or an annotation (.gtf, .gff; identifies regions containing genes or TEs) may be included in the analysis steps. 
+
 
 ## Analysis steps
 
