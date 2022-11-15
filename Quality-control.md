@@ -49,7 +49,7 @@ Then, to run MultiQC on all the files in a directory of sequence, run the follow
 
 OR
 
-`multiqc /results/ #Run on directory via path
+`multiqc /results/` #Run on directory via path
 
 #MultiQC will generate an .html file. The easiest way to see this is to open the Great Lakes GUI (see "Great Lakes Remote Desktop"(https://arc.umich.edu/greatlakes/user-guide/#document-5) or transfer it to your computer.
 
