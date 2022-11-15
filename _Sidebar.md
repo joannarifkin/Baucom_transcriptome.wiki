@@ -2,7 +2,7 @@
 
 ***
 
-## [Overview](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Overview)
+## [Overview](https://github.com/joannarifkin/Baucom_transcriptome/wiki/)
 
 ***
 
