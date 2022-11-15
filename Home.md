@@ -2,11 +2,12 @@ Welcome to the Baucom_transcriptome wiki! You can find resources here to perform
 
 First, identify your goals. Do you want to ...
 
-* quantify expression levels?*
-*     call SNPs?
-*     identify GO groups / gene functions?
-*     categorize mutations into synonymous vs. nonsynomymous? 
-*     perform tests of selection? (e.g. dn/ds)
+* quantify expression levels?
+** if so ...
+* call SNPs?
+* identify GO groups / gene functions?
+* categorize mutations into synonymous vs. nonsynomymous? 
+* perform tests of selection? (e.g. dn/ds)
 
     Relevant papers:  
         https://doi.org/10.1186/s13059-016-0881-8
