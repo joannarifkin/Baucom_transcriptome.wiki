@@ -1,4 +1,4 @@
-#Modules 101
+# Modules 101
 
 Great Lakes uses a system called LMod (https://lmod.readthedocs.io/en/latest/) to easily load and unload software. 
 
