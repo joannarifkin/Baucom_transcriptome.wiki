@@ -24,7 +24,11 @@ To use it on Great Lakes, first locate and load the module:
 `module load fastqc/0.11.9-p6ckgle`
 
 
-To run FastQC on all the files in the directory, modify the script FastQC_array.sh(https://github.com/joannarifkin/Baucom_transcriptome/blob/main/FastQC_array.sh) according to your needs. Replace the file path in "file=$(ls ./*.fastq.gz | sed -n ${SLURM_ARRAY_TASK_ID}p)" (specifically the "./*.fastq.gz") to point to the directory containing your reads. 
+To run FastQC on all the files in the directory, modify the script FastQC_array.sh(https://github.com/joannarifkin/Baucom_transcriptome/blob/main/FastQC_array.sh) according to your needs. Replace the file path in the line 
+
+`"file=$(ls ./*.fastq.gz | sed -n ${SLURM_ARRAY_TASK_ID}p)"`
+
+(specifically the "./*.fastq.gz") to point to the directory containing your reads. 
 
 Run it from the directory where you'd like the analysis to be. It will create a new directory to store the output.
 
