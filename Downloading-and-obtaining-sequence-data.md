@@ -43,6 +43,9 @@ There are a variety of other approaches to batch downloading from the SRA. Explo
 
 COGE, the Comparative Genomics platform, contains genomes and annotations for many species. Use a web browser to navigate to the genome of your choice - e.g., the Ipomoea purpurea genome (https://genomevolution.org/coge/GenomeInfo.pl?gid=58735).
 
+![Downloading a genome from COGE](https://user-images.githubusercontent.com/22986506/201996058-ec03da02-b26d-4cb3-952f-f8d62f498249.png)
+
+
 You can interact with COGE either through the graphical interface (click the file format you want, then transfer it using FileZilla) or the command line (right click the file format you want, copy the address, and run the command below in the folder you want to put your genome in).
 
 `wget https://genomevolution.org/coge/api/v1/genomes/58735/sequence` #Download the Ipomoea purpurea genome fasta sequence from the command line.
