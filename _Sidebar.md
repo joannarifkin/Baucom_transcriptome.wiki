@@ -7,6 +7,8 @@
 ## [Getting Started](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Getting-Started)
 ### [Setting up your Great Lakes account](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Getting-Started#setting-up-your-great-lakes-account)
 
+***
+
 ## [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data)
 ### [Questions before you start](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data#questions-before-you-start)
 [Downloading sequence you generated](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data#downloading-sequence-you-generated)
