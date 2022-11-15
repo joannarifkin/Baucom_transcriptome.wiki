@@ -17,15 +17,8 @@ First, identify your goals. Do you want to ...
 
 [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data) - a brief guide to retrieving publicly available sequence data from the Sequence Read Archive and Comparative Genomics resources
 
-#2. QC reads (after 1)
-	Use FastQC to get a file-by-file picture of what's up with your reads
-	Use MultiQC to summarize FastQC results for many files
-	Consider the specific QC expectations for your sequencing type. What are your expectations about levels of sequence duplication, read length, and quality depending on whether you are using short- or long-read sequencing of a whole-genome library, a transcriptome library, a reduced representation library, etc.?
-	Detailed instructions: 
-		QC.txt
-    Sample script: 
-		FastQC_array.sh
-		
+[Quality control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control) - assess the quality of your next-generation sequencing reads
+
 
 #3. Trim reads (after 1 and 2)
     Deciding whether to trim: trimming off adapters is an extra computational step that adds time. It's probably better for some downstream analyses, but reads clipped by trimming software can often be rescued and some downstream software (e.g. Subreads, GATK, STAR) handles untrimmed reads fine, particularly with RNASeq. Trimming reduces available information, as well as increasing computational demands. Trim if you want to prioritize quality for some applications (e.g. assembly), or skip trimming if you're in a hurry, really want to squeeze every drop out of the sequence data, or are using a pipeline that doesn't require it. Best practices and research findings on this seem to change frequently, so it's a good place to weigh the options and make a judgment call. 
