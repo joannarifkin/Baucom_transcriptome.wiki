@@ -20,6 +20,10 @@ Do you want to ...
 * categorize mutations into synonymous vs. nonsynomymous? 
 * perform tests of selection? (e.g. dn/ds)
 
+## A graphical overview of next-generation sequence analysis
+
+![image](https://user-images.githubusercontent.com/22986506/202009097-07768e34-8b92-47f0-896d-e3566df97506.png)
+
 
 ## Analysis steps
 
