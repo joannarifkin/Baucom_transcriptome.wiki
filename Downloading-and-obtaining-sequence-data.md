@@ -15,6 +15,7 @@ The Sequencing Read Archive (SRA) is a repository of publicly available data gen
 First, activate the SRA tools module in the Baucom lab directory:
 	
 `module use /nfs/turbo/rsbaucom/lab/Lmod`
+
 `module load SRA_tools_module`
 
 Or, install your own copy of SRA toolkit in your the directory of your choice from the SRA tools repository (https://github.com/ncbi/sra-tools/wiki/02.-Installing-SRA-Toolkit).
@@ -48,11 +49,11 @@ You can interact with COGE either through the graphical interface (click the fil
 
 COGE may add a string to the beginning of genome fasta headings. Eric Lyons believes this was done "to make blastdb happy when dealing with string vs number names for chromosomes" and provides a perl script to fix it:
 
-`cp Ipomoea_purpurea.faa Ipomoea_purpurea_headings_fixed.faa
-perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &`
+`cp Ipomoea_purpurea.faa Ipomoea_purpurea_headings_fixed.faa`
+
+`perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &`
 
 STAR requires a gtf. If only a gff was available, you can convert it with converting with gffread (https://github.com/gpertea/gffread)
 		
-`export PATH=$PATH:/home/jlrifkin/Software/gffread
-gffread -T Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gff -o Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gtf &`
+`gffread -T Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gff -o Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gtf &`
 
