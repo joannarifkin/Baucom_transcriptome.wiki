@@ -58,28 +58,27 @@ OR
 
 `multiqc /results/` #Run on directory via path
 
-#MultiQC will generate an .html file. The easiest way to see this is to open the Great Lakes GUI (see "Great Lakes Remote Desktop"(https://arc.umich.edu/greatlakes/user-guide/#document-5) or transfer it to your computer.
+MultiQC will generate an .html file. The easiest way to see this is to open the Great Lakes GUI (see "Great Lakes Remote Desktop"(https://arc.umich.edu/greatlakes/user-guide/#document-5) or transfer it to your computer.
 
-#Output
-  /// MultiQC 🔍 | v1.12
+`Output`
+  `/// MultiQC 🔍 | v1.12`
 
-|           multiqc | Search path : /gpfs/accounts/rsbaucom_root/rsbaucom0/jlrifkin/Transcriptome_fitness_expression/FastQC
-|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 178/178
+`|           multiqc | Search path : /gpfs/accounts/rsbaucom_root/rsbaucom0/jlrifkin/Transcriptome_fitness_expression/FastQC`
+`|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 178/178`
 
-[jlrifkin@gl-login2 FastQC]$ |            fastqc | Found 89 reports
-|           multiqc | Compressing plot data
-|           multiqc | Report      : multiqc_report.html
-|           multiqc | Data        : multiqc_data
-|           multiqc | MultiQC complete
+`[jlrifkin@gl-login2 FastQC]$ |            fastqc | Found 89 reports`
+`|           multiqc | Compressing plot data`
+`|           multiqc | Report      : multiqc_report.html`
+`|           multiqc | Data        : multiqc_data`
+`|           multiqc | MultiQC complete`
 
-[1]+  Done                    multiqc .
+`[1]+  Done                    multiqc .`
 
-In transcriptome sequence, we expect to see high levels of sequence duplication. 
 
 
 ## Special cases
 
-If for some reason you need to install your own version:
+If for some reason you need to install your own version of FastQC:
 
 > Download FastQC from this website: https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc
 
