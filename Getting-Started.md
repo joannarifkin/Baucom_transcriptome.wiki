@@ -64,4 +64,4 @@ Either of these commands will create a job number that you can use to track your
 
 `squeue -u [yourusername]` #will show your running jobs
 
-`mh
+`my_job_statistics [jobid]` #will output statistics on a completed job
