@@ -34,7 +34,7 @@ Then,
 
 In some cases, the Baucom Lab module is a newer version of the Great Lakes module. You can choose which to use.
 
-## Commonly used modules and their locations
+## Commonly used modules
 
 ### Great Lakes built-in modules
 
