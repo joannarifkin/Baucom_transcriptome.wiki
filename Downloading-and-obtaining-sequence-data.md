@@ -35,7 +35,9 @@ Downloading a single file:
 
 `gzip SRR13449534.fastq &` #Compress the fastq file so it takes up less space
 	
-For multiple files, use a slurm script like this example (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Download_from_SRA_array.sh). This is a slurm script to download SRA files from an id list like this one (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/id_list.txt). To modify it for your own needs, you must 1) enter the file location you wish to download into, 2) make your own id list, and 3) change the line #SBATCH --array=1-89%10. The current format runs an array of 89 jobs, maximum 10 at a time. The first number should be the length of your list, and the one after the "%" should be the number of downloads you want happening simultaneously. 
+For multiple files, use a slurm script like this example (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Download_from_SRA_array.sh). This is a slurm script to download SRA files from an id list like this one (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/id_list.txt). 
+
+To modify it for your own needs, you must 1) enter the file location you wish to download into, 2) make your own id list, and 3) change the line #SBATCH --array=1-89%10. The current format runs an array of 89 jobs, maximum 10 at a time. The first number should be the length of your list, and the one after the "%" should be the number of downloads you want happening simultaneously. 
 
 There are a variety of other approaches to batch downloading from the SRA. Explore what works for you. You can find details and examples here (https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump)
 
