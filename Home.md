@@ -17,14 +17,6 @@ First, identify your goals. Do you want to ...
 
 [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data) - a brief guide to retrieving publicly available sequence data from the Sequence Read Archive and Comparative Genomics resources
 
-#1. Download / obtain sequence
-    Where will you store your sequence? Is this short-term or long-term storage?
-    Note that most sequencing facilities will give you a portal or wget script to download new reads. 
-	Detailed instructions: 
-		Downloading_and_obtaining_sequence.txt 
-    Sample script:
-		Download_from_SRA_array.sh will download a list of files from the SRA. 
-
 #2. QC reads (after 1)
 	Use FastQC to get a file-by-file picture of what's up with your reads
 	Use MultiQC to summarize FastQC results for many files
