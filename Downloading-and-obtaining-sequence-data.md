@@ -1,6 +1,6 @@
 # Questions before you start
 
-    Where will you store your sequence? Is this short-term or long-term storage? Most likely, you'll want to store the raw sequence in /turbo for future lab use. Create a directory in /turbo/rsbaucom (long-term storage), /scratch/rsbaucom_root/rsbaucom0 (short-term high-volume storage), or your home directory.
+Where will you store your sequence? Is this short-term or long-term storage? Most likely, you'll want to store the raw sequence in /turbo for future lab use. Create a directory in /turbo/rsbaucom (long-term storage), /scratch/rsbaucom_root/rsbaucom0 (short-term high-volume storage), or your home directory.
 
 ## Downloading sequence you generated
 
