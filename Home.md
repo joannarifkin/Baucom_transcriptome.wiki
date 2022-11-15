@@ -1,14 +1,21 @@
-Welcome to the Baucom_transcriptome wiki! This guide will take you through performing transcriptome analyses in the Baucom Lab.
+Welcome to the Baucom_transcriptome wiki! You can find resources here to perform transcriptome analyses in the Baucom Lab. 
 
-#0. Identify your goals. Do you want to ...
-    quantify expression levels?
-    call SNPs?
-    identify GO groups / gene functions?
-    categorize mutations into synonymous vs. nonsynomymous? 
-    perform tests of selection? (e.g. dn/ds)
+First, identify your goals. Do you want to ...
+
+*     quantify expression levels?*
+*     call SNPs?
+*     identify GO groups / gene functions?
+*     categorize mutations into synonymous vs. nonsynomymous? 
+*     perform tests of selection? (e.g. dn/ds)
 
     Relevant papers:  
         https://doi.org/10.1186/s13059-016-0881-8
+
+[Getting Started](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Getting-Started) - links to learning to navigate a command line interface and to access computing resources at the University of Michigan
+
+[Using Modules](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Using-modules) - a brief description of the system used on Great Lakes for loading programs and tools
+
+[Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data) - a brief guide to retrieving publicly available sequence data from the Sequence Read Archive and Comparative Genomics resources
 
 #1. Download / obtain sequence
     Where will you store your sequence? Is this short-term or long-term storage?
