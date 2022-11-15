@@ -31,18 +31,24 @@ Downloading a single file:
 
 `gzip SRR13449534.fastq &` #Compress the fastq file so it takes up less space
 	
-	#For multiple files, use a slurm script like the example. Note that you can change the options for file location etc.
-	#Download_from_SRA_array.sh is a slurm script to download SRA files from an id list like the example attached. To modify it for your own needs, you must 1) make your own id list and 2) change the line #SBATCH --array=1-89%10. The current format runs an array of 89 jobs, maximum 10 at a time. The top number should be the length of your list, the one after the "%" should be the number you want happening simultaneously. 
-	
-	#There are a variety of other approaches to batch downloading from the SRA. Explore what works for you. You can find details and examples here (https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump)
+For multiple files, use a slurm script like this example (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Download_from_SRA_array.sh). This is a slurm script to download SRA files from an id list like this one (https://github.com/joannarifkin/Baucom_transcriptome/blob/main/id_list.txt). To modify it for your own needs, you must 1) enter the file location you wish to download into, 2) make your own id list, and 3) change the line #SBATCH --array=1-89%10. The current format runs an array of 89 jobs, maximum 10 at a time. The first number should be the length of your list, and the one after the "%" should be the number of downloads you want happening simultaneously. 
 
-#Downloading a genome or annotation from COGE
+There are a variety of other approaches to batch downloading from the SRA. Explore what works for you. You can find details and examples here (https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump)
 
-    #Use a web browser to navigate to the genome of your choice - e.g., the Ipomoea purpurea genome https://genomevolution.org/coge/GenomeInfo.pl?gid=58735
-    #Transfer the files using Filezilla
-	#COGE may add a string to the beginning of genome fasta headings. Eric Lyons believes this was done "to make blastdb happy when dealing with string vs number names for chromosomes" and provides a perl script to fix it:
-	cp Ipomoea_purpurea.faa Ipomoea_purpurea_headings_fixed.faa
-	perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &
-	#STAR requires a gtf. If you downloaded a gffs, consider converting with gffread https://github.com/gpertea/gffread
-		export PATH=$PATH:/home/jlrifkin/Software/gffread
-		gffread -T Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gff -o Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gtf &
+## Downloading a genome or annotation from COGE
+
+COGE, the Comparative Genomics platform, contains genomes and annotations for many species. Use a web browser to navigate to the genome of your choice - e.g., the Ipomoea purpurea genome (https://genomevolution.org/coge/GenomeInfo.pl?gid=58735).
+
+You can interact with COGE either through the graphical interface (click the file format you want, then transfer it using FileZilla) or the command line (right click the file format you want, copy the address, and run the command below in the folder you want to put your genome in).
+
+`wget https://genomevolution.org/coge/api/v1/genomes/58735/sequence` #Download the Ipomoea purpurea genome fasta sequence from the command line.
+
+COGE may add a string to the beginning of genome fasta headings. Eric Lyons believes this was done "to make blastdb happy when dealing with string vs number names for chromosomes" and provides a perl script to fix it:
+
+`cp Ipomoea_purpurea.faa Ipomoea_purpurea_headings_fixed.faa
+perl -i -p -e "s/^lcl\|//g" Ipomoea_purpurea_headings_fixed.faa &
+
+STAR requires a gtf. If only a gff was available, you can convert it with converting with gffread (https://github.com/gpertea/gffread)
+		
+`export PATH=$PATH:/home/jlrifkin/Software/gffread
+gffread -T Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gff -o Ipomoea_purpurea_annos1-cds0-id_typename-nu1-upa1-add_chr0.gid58735.gtf &`
