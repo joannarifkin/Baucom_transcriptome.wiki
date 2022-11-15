@@ -15,3 +15,7 @@
 ***
 
 ## [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data)
+
+***
+
+## [Quality Control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control)
