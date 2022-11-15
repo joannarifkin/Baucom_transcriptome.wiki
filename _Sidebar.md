@@ -10,4 +10,8 @@
 
 ***
 
+## [Using Modules](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Using-modules)
+
+***
+
 ## [Downloading and obtaining sequence data](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Downloading-and-obtaining-sequence-data)
