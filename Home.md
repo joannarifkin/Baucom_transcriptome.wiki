@@ -17,7 +17,7 @@ Do you want to ...
    * if so ...
 * call SNPs?
 * identify GO groups / gene functions?
-* categorize mutations into synonymous vs. nonsynomymous? 
+* categorize mutations into synonymous vs. nonsynonymous? 
 * perform tests of selection? (e.g. dn/ds)
 
 ## A graphical overview of next-generation sequence analysis
