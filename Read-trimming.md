@@ -15,12 +15,12 @@ Best practices and research findings on this seem to change frequently, so read 
 
 There are many read-trimming options. Here are example scripts for two of them:
 
-    [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) is a powerful, tuneable trimming software for adapter removal and quality trimming. 
+[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) is a powerful, tuneable trimming software for adapter removal and quality trimming. 
 
-    [TrimGalore](https://github.com/FelixKrueger/TrimGalore) is an easy to use wrapper for FastQC and Cutadapt, which automatically removes Illumina adapters
+[TrimGalore](https://github.com/FelixKrueger/TrimGalore) is an easy to use wrapper for FastQC and Cutadapt, which automatically removes Illumina adapters
 
-	[Detailed instructions for running trimming programs on Great Lakes](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trimming.txt)
+[Detailed instructions for running trimming programs on Great Lakes](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trimming.txt)
 
-	[Sample script for running TrimGalore on many files](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trim_Galore_array.sh)
+[Sample script for running TrimGalore on many files](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trim_Galore_array.sh)
 
-	[Sample script for running Trimmomatic on many files](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trimmomatic_array.sh)
+[Sample script for running Trimmomatic on many files](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Trimmomatic_array.sh)
