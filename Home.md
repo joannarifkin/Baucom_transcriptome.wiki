@@ -45,7 +45,7 @@ The pages linked below describe parts of transcriptome analysis and link to samp
 
 [Trimming reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Read-trimming) - remove or truncate reads that fail quality cutoffs
 
-
+[Prepare genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq) - guide to identifying and indexing a genome, adding an annotation, and selecting an aligner
 
 
 #4. Prepare your resources: find your genome, find your annotation (if using), choose your aligner, update your alignment software, and index your genome (before or after 1)
