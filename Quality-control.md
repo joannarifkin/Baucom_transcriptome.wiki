@@ -11,7 +11,7 @@ For example, transcriptome sequencing and RADseq will both have higher levels of
 		
 ## Running FastQC
 
-FastQC(https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a reliable and accessible quality-control package for sequencing reads.
+[FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a reliable and accessible quality-control package for sequencing reads.
 
 To use it on Great Lakes, first locate and load the module:
 
@@ -24,7 +24,7 @@ To use it on Great Lakes, first locate and load the module:
 `module load fastqc/0.11.9-p6ckgle`
 
 
-To run FastQC on all the files in the directory, modify the script FastQC_array.sh(https://github.com/joannarifkin/Baucom_transcriptome/blob/main/FastQC_array.sh) according to your needs. Replace the file path in the line 
+To run FastQC on all the files in the directory, modify the script [FastQC_array.sh](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/FastQC_array.sh) according to your needs. Replace the file path in the line 
 
 
 `"file=$(ls ./*.fastq.gz | sed -n ${SLURM_ARRAY_TASK_ID}p)"`
