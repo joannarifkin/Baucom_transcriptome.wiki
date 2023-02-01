@@ -16,6 +16,7 @@ Do you want to ...
 * quantify expression levels?
    * if so ...
 * call SNPs?
+* explore population genetics (e.g. Fst, pi)?
 * identify GO groups / gene functions?
 * categorize mutations into synonymous vs. nonsynonymous? 
 * perform tests of selection? (e.g. dn/ds)
