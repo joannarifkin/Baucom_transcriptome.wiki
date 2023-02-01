@@ -24,7 +24,7 @@ For long reads: GMAP (unlikely to come up) https://academic.oup.com/bioinformati
 
 (Instructions for indexing genomes with STAR and RSubreads)[https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Index_genome.txt]
 
-[Sample SLURM STAR index script](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/STAR_index.sh) - this can also be run interactively!
+[Sample SLURM STAR index script](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/STAR_index.sh) - this can also be run interactively! It includes an optional genome annotation, which lets STAR include gene locations in its index.
 
 [Sample interactive RSubread script for running in R](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/RSubread_index_script.R) - run this interactively or via the SLURM wrapper below. 	
 
