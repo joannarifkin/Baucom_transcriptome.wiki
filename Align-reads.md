@@ -5,7 +5,7 @@ This guide includes two programs you can use for alignment: STAR 2-pass and RSub
 
 ### Aligning with STAR 2-pass
 
-	(STAR 2-pass)[https://github.com/alexdobin/STAR] has long been the recommended RNA-seq aligner from the [Broad Institute's GATK best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035531192-RNAseq-short-variant-discovery-SNPs-Indels-). STAR 2-pass first aligns all samples to collect a database of splice junctions, then repeats the alignment with the complete list of splice junctions as priors.
+(STAR 2-pass)[https://github.com/alexdobin/STAR] has long been the recommended RNA-seq aligner from the [Broad Institute's GATK best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035531192-RNAseq-short-variant-discovery-SNPs-Indels-). STAR 2-pass first aligns all samples to collect a database of splice junctions, then repeats the alignment with the complete list of splice junctions as priors.
 	
 First, make sure your genome is indexed (see [preparing genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq).
 
@@ -15,22 +15,22 @@ The first script, [Star_pass_1_array.sh](https://github.com/joannarifkin/Baucom_
 
 To speed up run time, increase the values in "#SBATCH --cpus-per-task=6" and "#SBATCH --mem=6GB." Note that the number in "--runThreadN" should match and cannot exceed the number in --cpus-per-task. 
 	
-		You have three options for version. Adding 
+You have three options for version. Adding 
 
 				module load Bioinformatics
 				module load Bioinformatics  gcc/10.3.0-k2osx5y
 				module load star/2.7.6a-aekjdpr
 				
-		will call the STAR version installed on Great Lakes for general use. 
+will call the STAR version installed on Great Lakes for general use. 
 		
-		Alternatively,
+Alternatively,
 		
 				module use /nfs/turbo/rsbaucom/lab/Lmod
 				module load STAR_module
 		
-			will call version 2.7.10a, installed in the Baucom lab turbo storage for lab use.
+will call version 2.7.10a, installed in the Baucom lab turbo storage for lab use.
 		
-		Or you can install a newer version and add it to your path.
+Or you can install a newer version and add it to your path.
 		
 To run the first pass, use an adaptation of Star_pass_1_array.sh. Submit the script with "sbatch Star_pass_1_array.sh" (or similar). Pay attention to memory and time limits - alignment is a memory-intensive process. If you're getting out-of-memory errors, increase the --mem-per-CPU allocation. Use "my_job_statistics <job_ID>" when you're done to right-size the memory allocation.
 		
