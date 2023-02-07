@@ -42,3 +42,13 @@ Splice junctions do not need to be concatenated - it's just easier to concatenat
 	
 	
 #Aligning with RSubread
+
+
+	RSubread is a fast and powerful aligning and read-counting pipeline embedded in R. It can be run either interactively or https://www.biostars.org/p/334107/
+
+	Detailed instructions: 
+		Alignment.txt
+    Sample scripts: 
+		RSubread_align_interactive.R #Align small numbers of files interactively in RStudio or R running on Great Lakes
+		SLURM_RSubread_align.sh #Wrapper for submitting RSubread_align_script.R as a job
+		RSubread_align_script.R #Align large numbers of files unattended
