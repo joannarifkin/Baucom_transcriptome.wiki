@@ -41,7 +41,7 @@ Splice junctions do not need to be concatenated - it's just easier to concatenat
 [Star_pass_2_array.sh](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/Star_pass_2_array.sh) is similar to pass 1 except ... it's pass 2. It includes a link to the splice junctions generated in pass 1 and outputs sorted rather than unsorted .bam files. 
 	
 	
-#Aligning with RSubread
+### Aligning with RSubread
 
 
 [RSubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html) is a fast and powerful aligning and read-counting pipeline embedded in R. It can be run interactively through R or wrapped in a SLURM script. 
