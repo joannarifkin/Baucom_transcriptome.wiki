@@ -7,7 +7,7 @@ This guide includes two programs you can use for alignment: STAR 2-pass and RSub
 
 [STAR 2-pass](https://github.com/alexdobin/STAR) has long been the recommended RNA-seq aligner from the [Broad Institute's GATK best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035531192-RNAseq-short-variant-discovery-SNPs-Indels-). STAR 2-pass first aligns all samples to collect a database of splice junctions, then repeats the alignment with the complete list of splice junctions as priors.
 	
-First, make sure your genome is indexed (see [preparing genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq).
+First, make sure your genome is indexed (see [preparing genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq)).
 
 Read the STAR manual to learn what the different options mean, and adjust them for your needs.
 
@@ -44,11 +44,9 @@ Splice junctions do not need to be concatenated - it's just easier to concatenat
 #Aligning with RSubread
 
 
-	RSubread is a fast and powerful aligning and read-counting pipeline embedded in R. It can be run either interactively or https://www.biostars.org/p/334107/
+[RSubread](https://bioconductor.org/packages/release/bioc/html/Rsubread.html) is a fast and powerful aligning and read-counting pipeline embedded in R. It can be run interactively through R or wrapped in a SLURM script. 
 
-	Detailed instructions: 
-		Alignment.txt
-    Sample scripts: 
-		RSubread_align_interactive.R #Align small numbers of files interactively in RStudio or R running on Great Lakes
-		SLURM_RSubread_align.sh #Wrapper for submitting RSubread_align_script.R as a job
-		RSubread_align_script.R #Align large numbers of files unattended
+[RSubread_align_interactive.R](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/RSubread_index_interactive.R) contains a demonstration script for installing RSubread and running it interactively via R on Great Lakes.  #Align small numbers of files interactively in RStudio or R running on Great Lakes. To use R on Great Lakes, either generate an interactive GUI batch session (https://greatlakes.arc-ts.umich.edu/pun/sys/dashboard/batch_connect/sessions) or use R in the command line (first run "module load R" and then "R"). 
+
+[RSubread_align_script.R](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/RSubread_align_script.R) and [SLURM_RSubread_align.sh](https://github.com/joannarifkin/Baucom_transcriptome/blob/main/SLURM_RSubread_align.sh) can be combined to align large numbers of files unattended. SLURM_RSubread_align.sh is a simple program that runs RSubread_align_script.R, which calls the RSubread library to align your reads. 
+
