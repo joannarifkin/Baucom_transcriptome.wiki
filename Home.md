@@ -48,22 +48,7 @@ The pages linked below describe parts of transcriptome analysis and link to samp
 
 [Prepare genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq) - guide to identifying and indexing a genome, adding an annotation, and selecting an aligner
 
-		
-		
-#5. Align your reads!
-	
-	STAR 2-pass (https://github.com/alexdobin/STAR) is recommended in the Broad Institute's GATK best practices. It is fast and sensitive. The 2-pass structure is tricky, but improves detection of splice junctions. The scripts here draw on this pipeline: https://evodify.com/rna-seq-star-snakemake/
-
-	RSubread is a fast and powerful aligning and read-counting pipeline embedded in R. It can be run either interactively or https://www.biostars.org/p/334107/
-
-	Detailed instructions: 
-		Alignment.txt
-    Sample scripts: 
-		Star_pass_1_array.sh
-		Star_pass_2_array.sh
-		RSubread_align_interactive.R #Align small numbers of files interactively in RStudio or R running on Great Lakes
-		SLURM_RSubread_align.sh #Wrapper for submitting RSubread_align_script.R as a job
-		RSubread_align_script.R #Align large numbers of files unattended
+[Align reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Align-reads) - match sequencing reads to locations in the genome to identify variants and count read depths		
 
 #6. Analyze! Select relevant steps below. Note that you can also combine aligning and read-counting steps in RSubread or STAR, but the more steps you do at once, the more issues you have to debug when it doesn't work.
 
