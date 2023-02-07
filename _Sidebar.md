@@ -18,4 +18,16 @@
 
 ***
 
-## [Quality Control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control)
+## [Quality control](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Quality-control)
+
+***
+
+## [Trimming reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Read-trimming)
+
+***
+
+## [Preparing genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq)
+
+***
+
+## [Align reads](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Align-reads)
