@@ -5,7 +5,7 @@ This guide includes two programs you can use for alignment: STAR 2-pass and RSub
 
 ### Aligning with STAR 2-pass
 
-(STAR 2-pass)[https://github.com/alexdobin/STAR] has long been the recommended RNA-seq aligner from the [Broad Institute's GATK best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035531192-RNAseq-short-variant-discovery-SNPs-Indels-). STAR 2-pass first aligns all samples to collect a database of splice junctions, then repeats the alignment with the complete list of splice junctions as priors.
+[STAR 2-pass](https://github.com/alexdobin/STAR) has long been the recommended RNA-seq aligner from the [Broad Institute's GATK best practices](https://gatk.broadinstitute.org/hc/en-us/articles/360035531192-RNAseq-short-variant-discovery-SNPs-Indels-). STAR 2-pass first aligns all samples to collect a database of splice junctions, then repeats the alignment with the complete list of splice junctions as priors.
 	
 First, make sure your genome is indexed (see [preparing genome resources](https://github.com/joannarifkin/Baucom_transcriptome/wiki/Genome-resources-for-RNAseq).
 
